@@ -1,4 +1,5 @@
 # Crawler de Votação
 
-Este crawler foi criado apenas para realizar o ranking de votos de todos os projetos do site.
-Crawler simples, usando o scrapy e desenvolvido em Python 2.7.
+Este crawler foi criado apenas para extrair a quantidade de votos de cada projeto do site. Funcionando especificamente para o site apresentado no spider.
+
+Crawler simples, desenvolvido em Python 2.7 utilizando o framework Scrapy 1.1.0.
